@@ -65,7 +65,7 @@ Method `initialize()` is intended to indicate the number of entities being proce
 It accepts a number of entities, to be handled. The number may be null for cases where you cannot determine
 its exact value.\
 Note, that you must initialize process before you can use its `handle()`, `skip()` and `finish()` methods.\
-You can check if the process has already been initialized with `isInitialized()` method.\
+You can check if the process has already been initialized with `isInitialized()` method.
 
 ### Handle method
 Method `handle()` is intended to increase the number of successfully processed entities.\
